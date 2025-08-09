@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualize Data</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Import styles.css -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Visualize Your Data</h1>
+
+        <label for="tableName">Select Dataset:</label>
+        <select id="tableName"></select>
+
+        <label for="chartType">Select Chart Type:</label>
+        <select id="chartType">
+            <option value="bar">Bar Chart</option>
+            <option value="pie">Pie Chart</option>
+            <option value="line">Line Chart</option>
+        </select>
+        <label for="xColumn">Select X-Axis Column:</label>
+        <select id="xColumn"></select>
+        <label for="yColumn">Select Y-Axis Column:</label>
+        <select id="yColumn"></select>
+        <button onclick="visualizeData()">Visualize Data</button>
+
+        <div id="chart"></div>
+
+        <h2>Uploaded Data</h2>
+
+        <div class="row-limit-container">
+            <div class="row-limit-group">
+                <label for="startRow">Start Row:</label>
+                <input type="number" id="startRow" value="1" min="1">
+            </div>
+            <div class="row-limit-group">
+                <label for="endRow">End Row:</label>
+                <input type="number" id="endRow" value="10" min="1">
+            </div>
+        </div>        
+
+
+        <div id="data-table"></div>
+    </div>
+    <script src="main.js"></script> <!-- Import main.js -->
+    <script src="drawChart.js"></script> <!-- Import drawChart.js -->
+</body>
+</html>

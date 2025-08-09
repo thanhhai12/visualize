@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Dataset</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Import styles.css -->
+</head>
+<body>
+    <div class="container">
+        <h1>Upload Your Dataset</h1>
+        <form action="/upload" method="post" enctype="multipart/form-data">
+            <input type="file" name="dataset" required>
+            <button type="submit">Upload</button>
+        </form>
+        <a href="/visualize">Visualize Data</a>
+    </div>
+</body>
+</html>
